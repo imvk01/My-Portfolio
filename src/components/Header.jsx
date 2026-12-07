@@ -27,7 +27,7 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${
+      className={`fixed top-0 left-0 w-full z-50 border-b border-black dark:border-white transition-all duration-200 ${
         scrolled
           ? "bg-white/70 dark:bg-custom-background-dark/80 backdrop-blur-2xl shadow-lg shadow-black/5 dark:shadow-black/20 py-2"
           : "bg-transparent py-4"
@@ -41,9 +41,9 @@ export default function Header() {
         <img
             src={logo}
             alt="Vikash Verma Logo"
-            className="w-20 h-20 object-scale-down rounded-full border border-gray-300 dark:border-gray-600 shadow-xl transition-colors duration-300"
+            className="w-12 h-12 object-scale-down rounded-full border border-gray-300 dark:border-gray-600 shadow-xl transition-colors duration-150"
           />
-          <span className="text-xl font-bold tracking-tight text-gray-900 dark:text-white group-hover:text-accent transition-colors duration-300">
+          <span className="text-xl font-bold tracking-tight text-gray-900 dark:text-white group-hover:text-accent transition-colors duration-150">
             VK<span className="text-accent">.</span>
           </span>
         </Link>
@@ -52,14 +52,14 @@ export default function Header() {
         <div className="flex items-center gap-3 lg:hidden">
           <button
             onClick={toggleDarkMode}
-            className="p-2.5 rounded-xl bg-gray-100 dark:bg-surface text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-surface-light transition-all duration-300"
+            className="p-2.5 rounded-xl bg-gray-100 dark:bg-surface text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-surface-light transition-all duration-150"
             aria-label="Toggle dark mode"
           >
             {darkMode ? <Sun size={18} /> : <Moon size={18} />}
           </button>
 
           <button
-            className="p-2.5 rounded-xl bg-gray-100 dark:bg-surface text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-surface-light transition-all duration-300"
+            className="p-2.5 rounded-xl bg-gray-100 dark:bg-surface text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-surface-light transition-all duration-150"
             onClick={() => setIsOpen(true)}
             aria-label="Open menu"
           >
@@ -75,7 +75,7 @@ export default function Header() {
               <Link
                 key={link.name}
                 to={link.path}
-                className={`relative px-4 py-2 rounded-xl text-sm font-medium transition-all duration-300 ${
+                className={`relative px-4 py-2 rounded-xl text-sm font-medium transition-all duration-150 ${
                   isActive
                     ? "text-accent bg-accent/10"
                     : "text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-surface"
@@ -90,7 +90,7 @@ export default function Header() {
             <a
               href={resumeFile}
               download="Vikash_CV.pdf"
-              className="flex items-center gap-2 bg-accent hover:bg-accent-dark text-white px-4 py-2 rounded-xl text-sm font-medium transition-all duration-300 hover:shadow-lg hover:shadow-accent/25"
+              className="flex items-center gap-2 bg-accent hover:bg-accent-dark text-on-accent px-4 py-2 rounded-full text-sm font-medium transition-all duration-150 hover:shadow-lg hover:shadow-accent/25"
             >
               <Download size={15} />
               Resume
@@ -98,7 +98,7 @@ export default function Header() {
 
             <button
               onClick={toggleDarkMode}
-              className="p-2.5 rounded-xl bg-gray-100 dark:bg-surface text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-surface-light transition-all duration-300"
+              className="p-2.5 rounded-xl bg-gray-100 dark:bg-surface text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-surface-light transition-all duration-150"
               aria-label="Toggle dark mode"
             >
               {darkMode ? <Sun size={18} /> : <Moon size={18} />}

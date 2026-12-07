@@ -22,9 +22,9 @@ function PageLoader({ children }) {
 
   if (loading) {
     return (
-      <div className="fixed inset-0 flex justify-center items-center bg-custom-background dark:bg-custom-background-dark z-50 transition-colors duration-300">
+      <div className="fixed inset-0 flex justify-center items-center bg-custom-background dark:bg-custom-background-dark z-50 transition-colors duration-150">
         <div className="flex flex-col items-center gap-4">
-          <PropagateLoader color="#8b5cf6" size={16} />
+          <PropagateLoader color="rgb(var(--accent))" size={16} />
           <span className="text-sm text-gray-400 font-mono tracking-wider animate-pulse">loading</span>
         </div>
       </div>
@@ -44,7 +44,7 @@ export default function App() {
   }, [isDark]);
 
   return (
-    <div className="flex flex-col min-h-screen bg-custom-background dark:bg-custom-background-dark transition-colors duration-500 text-gray-900 dark:text-gray-100 noise-bg">
+    <div className="flex flex-col min-h-screen bg-custom-background dark:bg-custom-background-dark transition-colors duration-200 text-gray-900 dark:text-gray-100 noise-bg">
       <BrowserRouter>
         <ScrollToTop />
         <Header isDark={isDark} toggleDark={() => setIsDark(!isDark)} />
@@ -52,7 +52,7 @@ export default function App() {
           <Suspense
             fallback={
               <div className="fixed inset-0 flex justify-center items-center bg-custom-background dark:bg-custom-background-dark z-50">
-                <PropagateLoader color="#8b5cf6" size={16} />
+                <PropagateLoader color="rgb(var(--accent))" size={16} />
               </div>
             }
           >

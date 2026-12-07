@@ -44,7 +44,7 @@ export default function About() {
           <p className="text-gray-500 dark:text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed">
             I'm <span className="font-semibold text-gray-900 dark:text-white">Vikash Verma</span>,
             a Full-Stack Software Engineer working at{" "}
-            <span className="font-semibold text-accent">Delivery Hero SE</span> as a Werkstudent
+            <span className="font-semibold text-accent">Delivery Hero SE</span>{" "}
             while finishing my M.Sc. in Software Engineering at the University of Europe for Applied Sciences, Berlin.
           </p>
         </div>
@@ -53,7 +53,7 @@ export default function About() {
         <div ref={introRef} className="reveal max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center mb-24">
           <div className="flex justify-center">
             <div className="relative">
-              <div className="absolute -inset-1 bg-gradient-to-br from-accent/30 to-pink-400/30 rounded-full blur-lg" />
+              <div className="absolute -inset-1 bg-gradient-to-br from-accent/30 to-accent-2/30 rounded-full blur-lg" />
               <img
                 src={profileImage}
                 alt="Vikash Verma"
@@ -69,7 +69,7 @@ export default function About() {
             <p className="text-sm font-mono text-gray-500 dark:text-gray-400 mb-5">TypeScript · React · Node.js · AWS · AI/LLM</p>
 
             <p className="text-gray-600 dark:text-gray-400 mb-4 leading-relaxed">
-              At Delivery Hero, I build AI-driven internal tools with LLMs and RAG, used by 200+
+              At Delivery Hero SE, I build AI-driven internal tools with LLMs and RAG, used by 200+
               stakeholders across brands like foodpanda, talabat, Glovo and PedidosYa.
             </p>
 
@@ -106,7 +106,7 @@ export default function About() {
                   <span className="text-xs font-mono text-green-400 uppercase tracking-wider">Current</span>
                 </div>
                 <h3 className="text-xl font-semibold text-accent mb-1">
-                  Full-Stack Software Engineer (Werkstudent)
+                  Full-Stack Software Engineer
                 </h3>
                 <p className="text-gray-500 dark:text-gray-400 mb-4">
                   Delivery Hero SE — Berlin, Germany · June 2026 – Present
@@ -128,7 +128,7 @@ export default function About() {
               </div>
               <img
                 src={dhLogo}
-                alt="Delivery Hero"
+                alt="Delivery Hero SE"
                 className="w-auto h-auto sm:w-72 sm:h-44 object-contain bg-white p-3 rounded-xl shadow-md"
               />
             </div>
@@ -237,7 +237,7 @@ export default function About() {
         {/* ===== CTA ===== */}
         <div ref={ctaRef} className="reveal max-w-3xl lg:max-w-6xl mx-auto text-center">
           <div className="relative glass-card p-12 overflow-hidden">
-            <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-accent via-purple-400 to-pink-400" />
+            <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-accent to-accent-2" />
             <Rocket className="w-32 mx-auto mb-4" />
             <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-4">
               Let's Build Something Great
@@ -247,7 +247,7 @@ export default function About() {
             </p>
             <a
               href="/contact-me"
-              className="inline-flex items-center gap-2 bg-accent hover:bg-accent-dark text-white px-6 py-3 rounded-xl font-medium transition-all duration-300 hover:shadow-lg hover:shadow-accent/25"
+              className="inline-flex items-center gap-2 bg-accent hover:bg-accent-dark text-on-accent px-6 py-3 rounded-full font-medium transition-all duration-150 hover:shadow-lg hover:shadow-accent/25"
             >
               Contact Me
             </a>
