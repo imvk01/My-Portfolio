@@ -155,7 +155,7 @@ export default function Projects() {
               className="glass-card p-7 hover-lift flex flex-col relative overflow-hidden group"
             >
               {/* Decorative gradient blob */}
-              <div className="absolute -top-12 -right-12 w-32 h-32 bg-accent/10 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="absolute -top-12 -right-12 w-32 h-32 bg-accent/10 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-200" />
 
               <h2 className="text-lg font-bold text-gray-900 dark:text-white mb-2 relative z-10">
                 {project.name}
@@ -187,7 +187,7 @@ export default function Projects() {
                   href={project.live}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-1.5 bg-accent hover:bg-accent-dark text-white px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 hover:shadow-md hover:shadow-accent/20"
+                  className="flex items-center gap-1.5 bg-accent hover:bg-accent-dark text-on-accent px-4 py-2 rounded-full text-sm font-medium transition-all duration-150 hover:shadow-md hover:shadow-accent/20"
                 >
                   Live <FaExternalLinkAlt size={11} />
                 </a>
@@ -195,7 +195,7 @@ export default function Projects() {
                 {project.privateRepo ? (
                   <button
                     onClick={() => setSelectedProject(project.name)}
-                    className="flex items-center gap-1.5 border border-gray-200 dark:border-white/10 px-4 py-2 rounded-lg text-sm text-gray-600 dark:text-gray-400 hover:border-accent hover:text-accent transition-all duration-300"
+                    className="flex items-center gap-1.5 border border-gray-200 dark:border-white/10 px-4 py-2 rounded-lg text-sm text-gray-600 dark:text-gray-400 hover:border-accent hover:text-accent transition-all duration-150"
                   >
                     <FaLock size={11} /> Private
                   </button>
@@ -204,7 +204,7 @@ export default function Projects() {
                     href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-1.5 border border-gray-200 dark:border-white/10 px-4 py-2 rounded-lg text-sm text-gray-600 dark:text-gray-400 hover:border-accent hover:text-accent transition-all duration-300"
+                    className="flex items-center gap-1.5 border border-gray-200 dark:border-white/10 px-4 py-2 rounded-lg text-sm text-gray-600 dark:text-gray-400 hover:border-accent hover:text-accent transition-all duration-150"
                   >
                     GitHub <FaGithub size={13} />
                   </a>
@@ -246,7 +246,7 @@ export default function Projects() {
               </p>
               <button
                 onClick={() => setSelectedProject(null)}
-                className="bg-accent hover:bg-accent-dark text-white px-6 py-2.5 rounded-xl text-sm font-medium transition-all duration-300"
+                className="bg-accent hover:bg-accent-dark text-on-accent px-6 py-2.5 rounded-full text-sm font-medium transition-all duration-150"
               >
                 Got it
               </button>

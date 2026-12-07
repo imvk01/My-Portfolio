@@ -8,20 +8,22 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        'custom-background': '#f8fafc',
-        'custom-background-dark': '#0a0a0f',
+        gray: require('tailwindcss/colors').stone,
+        'custom-background': '#faf6ef',
+        'custom-background-dark': '#11100e',
         'custom-card': '#ffffff',
-        'custom-card-dark': '#12121a',
-        'accent': '#8b5cf6',
-        'accent-light': '#a78bfa',
-        'accent-dark': '#7c3aed',
-        'surface': '#16161f',
-        'surface-light': '#1e1e2a',
+        'custom-card-dark': '#191714',
+        'accent': 'rgb(var(--accent) / <alpha-value>)',
+        'accent-dark': 'rgb(var(--accent-hover) / <alpha-value>)',
+        'accent-2': 'rgb(var(--accent-2) / <alpha-value>)',
+        'on-accent': 'rgb(var(--on-accent) / <alpha-value>)',
+        'surface': '#1b1916',
+        'surface-light': '#282420',
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
         mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
-        display: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['Space Grotesk', 'Inter', 'system-ui', 'sans-serif'],
       },
       animation: {
         'fade-in': 'fadeIn 0.6s ease-out forwards',
@@ -65,8 +67,8 @@ module.exports = {
           '50%': { transform: 'translateY(-12px)' },
         },
         pulseGlow: {
-          '0%, 100%': { boxShadow: '0 0 20px rgba(139,92,246,0.3)' },
-          '50%': { boxShadow: '0 0 40px rgba(139,92,246,0.6)' },
+          '0%, 100%': { boxShadow: '0 0 20px rgb(var(--accent) / 0.3)' },
+          '50%': { boxShadow: '0 0 40px rgb(var(--accent) / 0.6)' },
         },
         gradientShift: {
           '0%': { backgroundPosition: '0% 50%' },

@@ -21,7 +21,7 @@ export default function PageWrapper({ children }) {
   }, []);
 
   return (
-    <div className="min-h-screen bg-custom-background dark:bg-custom-background-dark text-gray-900 dark:text-gray-100 transition-colors duration-500">
+    <div className="min-h-screen bg-custom-background dark:bg-custom-background-dark text-gray-900 dark:text-gray-100 transition-colors duration-200">
       {children}
     </div>
   );

@@ -41,10 +41,10 @@ export default function Recommendations() {
                 <img
                   src={image}
                   alt={`Recommendation ${index + 1}`}
-                  className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
+                  className="w-full h-auto object-cover transition-transform duration-200 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-accent/0 group-hover:bg-accent/10 transition-colors duration-300 flex items-center justify-center">
-                  <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-sm font-medium bg-black/40 px-4 py-2 rounded-lg backdrop-blur-sm">
+                <div className="absolute inset-0 bg-accent/0 group-hover:bg-accent/10 transition-colors duration-150 flex items-center justify-center">
+                  <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-150 text-sm font-medium bg-black/40 px-4 py-2 rounded-lg backdrop-blur-sm">
                     Click to enlarge
                   </span>
                 </div>

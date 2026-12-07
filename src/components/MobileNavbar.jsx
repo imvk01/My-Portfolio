@@ -19,7 +19,7 @@ function MobileNavbar({ isOpen, setIsOpen }) {
   return (
     <div
       onClick={() => setIsOpen(false)}
-      className={`fixed inset-0 bg-black/50 backdrop-blur-sm transition-all duration-300 z-50 ${
+      className={`fixed inset-0 bg-black/50 backdrop-blur-sm transition-all duration-150 z-50 ${
         isOpen ? "opacity-100 visible" : "opacity-0 invisible"
       }`}
     >
@@ -28,7 +28,7 @@ function MobileNavbar({ isOpen, setIsOpen }) {
         className={`absolute top-0 right-0 h-screen w-4/5 max-w-sm 
           bg-white dark:bg-custom-background-dark
           shadow-2xl
-          transform transition-transform duration-300 ease-out
+          transform transition-transform duration-150 ease-out
           ${isOpen ? "translate-x-0" : "translate-x-full"}`}
       >
         {/* Header */}
@@ -71,7 +71,7 @@ function MobileNavbar({ isOpen, setIsOpen }) {
               href={resumeFile}
               download="Vikash_CV.pdf"
               onClick={() => setIsOpen(false)}
-              className="flex items-center justify-center gap-2 bg-accent hover:bg-accent-dark text-white px-5 py-3 rounded-xl text-sm font-semibold transition-all duration-300 shadow-lg shadow-accent/20"
+              className="flex items-center justify-center gap-2 bg-accent hover:bg-accent-dark text-on-accent px-5 py-3 rounded-full text-sm font-semibold transition-all duration-150 shadow-lg shadow-accent/20"
             >
               Download Resume
             </a>

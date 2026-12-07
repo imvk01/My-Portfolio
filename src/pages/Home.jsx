@@ -120,21 +120,19 @@ export default function Home() {
       <div className="w-full min-h-screen">
         {/* ===== HERO ===== */}
         <section className="relative min-h-screen flex items-center overflow-hidden">
-          {/* Background gradient orbs */}
-          <div className="absolute top-20 left-10 w-72 h-72 bg-accent/20 rounded-full blur-[100px] animate-float" />
-          <div className="absolute bottom-20 right-10 w-96 h-96 bg-pink-500/10 rounded-full blur-[120px] animate-float" style={{ animationDelay: '3s' }} />
+          <div className="hero-grid absolute inset-0" aria-hidden="true" />
 
           <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 py-32 flex flex-col lg:flex-row items-center gap-12 lg:gap-20 w-full">
             {/* Text */}
             <div className="flex-1 text-center lg:text-left animate-fade-up">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 border border-accent/20 mb-6">
-                <img src={dhLogo} alt="Delivery Hero" className="h-4 w-auto" />
-                <span className="text-sm font-medium text-accent">Working Student @ Delivery Hero</span>
+                <img src={dhLogo} alt="Delivery Hero SE" className="h-4 w-auto" />
+                <span className="text-sm font-medium text-accent">Delivery Hero SE</span>
               </div>
 
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-gray-900 dark:text-white mb-4 leading-[1.1]">
+              <h1 className="text-5xl sm:text-7xl lg:text-8xl font-bold tracking-tighter text-gray-900 dark:text-white mb-6 leading-[0.95]">
                 Hi, I'm{" "}
-                <span className="gradient-text">Vikash Verma</span>
+                <span className="block text-accent">Vikash Verma.</span>
               </h1>
 
               <div className="h-10 mb-6">
@@ -147,26 +145,26 @@ export default function Home() {
               <p className="text-gray-600 dark:text-gray-400 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed mb-8">
                 Building modern, scalable web experiences with the MERN stack and beyond.
                 Pursuing M.Sc. Software Engineering in Berlin while shipping production code
-                at Delivery Hero.
+                at Delivery Hero SE.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
                 <button
                   onClick={() => navigate("/contact-me")}
-                  className="group flex items-center justify-center gap-2 bg-accent hover:bg-accent-dark text-white px-6 py-3 rounded-xl font-medium transition-all duration-300 hover:shadow-lg hover:shadow-accent/25"
+                  className="group flex items-center justify-center gap-2 bg-accent hover:bg-accent-dark text-on-accent px-6 py-3 rounded-full font-medium transition-all duration-150 hover:shadow-lg hover:shadow-accent/25"
                 >
                   Let's Connect
-                  <FaArrowRight className="text-sm transition-transform duration-300 group-hover:translate-x-1" />
+                  <FaArrowRight className="text-sm transition-transform duration-150 group-hover:translate-x-1" />
                 </button>
                 <button
                   onClick={() => navigate("/about")}
-                  className="flex items-center justify-center gap-2 bg-gray-100 dark:bg-surface hover:bg-gray-200 dark:hover:bg-surface-light text-gray-700 dark:text-gray-300 px-6 py-3 rounded-xl font-medium transition-all duration-300"
+                  className="flex items-center justify-center gap-2 bg-gray-100 dark:bg-surface hover:bg-gray-200 dark:hover:bg-surface-light text-gray-700 dark:text-gray-300 px-6 py-3 rounded-full font-medium transition-all duration-150"
                 >
                   <FaUser className="text-sm" /> About Me
                 </button>
                 <button
                   onClick={handleMail}
-                  className="flex items-center justify-center gap-2 border border-gray-200 dark:border-white/10 hover:border-accent dark:hover:border-accent text-gray-700 dark:text-gray-300 hover:text-accent px-6 py-3 rounded-xl font-medium transition-all duration-300"
+                  className="flex items-center justify-center gap-2 border border-gray-200 dark:border-white/10 hover:border-accent dark:hover:border-accent text-gray-700 dark:text-gray-300 hover:text-accent px-6 py-3 rounded-full font-medium transition-all duration-150"
                 >
                   <FaEnvelope className="text-sm" /> Mail Me
                 </button>
@@ -176,14 +174,14 @@ export default function Home() {
             {/* Profile Image */}
             <div className="flex-shrink-0 animate-fade-up" style={{ animationDelay: '0.3s' }}>
               <div className="relative">
-                <div className="absolute -inset-1 bg-gradient-to-br from-accent via-purple-400 to-pink-400 rounded-full blur-md opacity-40 animate-pulse-glow" />
+                <div className="absolute inset-0 translate-x-4 translate-y-4 bg-accent rounded-lg" />
                 <img
                   src={profileImage}
                   alt="Vikash Verma"
-                  className="relative w-56 sm:w-64 lg:w-80 h-56 sm:h-64 lg:h-80 rounded-full object-cover shadow-2xl border-2 border-white/10"
+                  className="relative w-60 sm:w-72 lg:w-80 h-72 sm:h-96 rounded-lg object-cover border border-gray-900/20 dark:border-white/20"
                 />
               </div>
-              <div className="text-center mt-5">
+              <div className="text-center mt-8">
                 <h3 className="text-xl font-bold text-gray-900 dark:text-white tracking-tight">Vikash Verma</h3>
                 <p className="text-sm text-gray-500 dark:text-gray-400 font-mono">Berlin, Germany</p>
               </div>
@@ -201,9 +199,9 @@ export default function Home() {
         {/* ===== FEATURED PROJECTS ===== */}
         <section ref={projectsRef} className="reveal py-24 px-6 sm:px-10 lg:px-16 bg-gray-50/50 dark:bg-surface/30">
           <div className="max-w-7xl mx-auto">
-            <div className="text-center mb-16">
+            <div className="mb-12 border-t-2 border-gray-900 dark:border-white/80 pt-6">
               <span className="text-sm font-mono text-accent tracking-widest uppercase">Portfolio</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mt-3">
+              <h2 className="text-4xl sm:text-6xl font-bold tracking-tighter text-gray-900 dark:text-white mt-3">
                 Featured Projects
               </h2>
             </div>
@@ -225,7 +223,7 @@ export default function Home() {
                 <SwiperSlide key={idx} className="!h-auto">
                   <div className="glass-card p-6 hover-lift w-full h-full flex flex-col group">
                     <div className="-mx-2 -mt-2 mb-5 rounded-xl overflow-hidden border border-gray-200/60 dark:border-white/5">
-                      <BrowserThumb variant={idx} className="w-full h-auto block transition-transform duration-500 group-hover:scale-105" />
+                      <BrowserThumb variant={idx} className="w-full h-auto block transition-transform duration-200 group-hover:scale-105" />
                     </div>
                     <div className="flex-grow">
                       <h4 className="text-lg font-semibold mb-2 text-gray-900 dark:text-white">
@@ -242,7 +240,7 @@ export default function Home() {
                       href={proj.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-sm text-accent font-medium hover:gap-3 transition-all duration-300 mt-auto"
+                      className="inline-flex items-center gap-1.5 text-sm text-accent font-medium hover:gap-3 transition-all duration-150 mt-auto"
                     >
                       View Project <FaArrowRight className="text-xs" />
                     </a>
@@ -254,7 +252,7 @@ export default function Home() {
             <div className="text-center mt-4">
               <button
                 onClick={() => navigate("/projects")}
-                className="text-sm text-gray-500 dark:text-gray-400 hover:text-accent font-medium transition-colors duration-300"
+                className="text-sm text-gray-500 dark:text-gray-400 hover:text-accent font-medium transition-colors duration-150"
               >
                 View all projects →
               </button>
@@ -265,12 +263,12 @@ export default function Home() {
         {/* ===== WORK ROADMAP ===== */}
         <section ref={roadmapRef} className="reveal py-24 px-6 sm:px-10 lg:px-16">
           <div className="max-w-6xl mx-auto">
-            <div className="text-center mb-16">
+            <div className="mb-12 border-t-2 border-gray-900 dark:border-white/80 pt-6">
               <span className="text-sm font-mono text-accent tracking-widest uppercase">Roadmap</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mt-3">
+              <h2 className="text-4xl sm:text-6xl font-bold tracking-tighter text-gray-900 dark:text-white mt-3">
                 How I Work
               </h2>
-              <p className="text-gray-500 dark:text-gray-400 mt-4 max-w-2xl mx-auto">
+              <p className="text-gray-500 dark:text-gray-400 mt-4 max-w-2xl">
                 From the first conversation to production, here's the path every feature takes.
               </p>
             </div>
@@ -305,9 +303,9 @@ export default function Home() {
                 <div className="relative grid grid-cols-6 h-full">
                   {roadmap.map(({ icon: Icon, title }, i) => (
                     <div key={title} className={`flex justify-center ${i % 2 ? "items-end" : "items-start"}`}>
-                      <div className="relative w-16 h-16 rounded-full bg-white dark:bg-surface border-2 border-accent flex items-center justify-center shadow-lg shadow-accent/20 hover:scale-110 transition-transform duration-300">
+                      <div className="relative w-16 h-16 rounded-full bg-white dark:bg-surface border-2 border-accent flex items-center justify-center shadow-lg shadow-accent/20 hover:scale-110 transition-transform duration-150">
                         <Icon className="w-7 h-7 text-accent" />
-                        <span className="absolute -top-2 -right-2 w-6 h-6 rounded-full bg-accent text-white text-xs font-bold flex items-center justify-center">
+                        <span className="absolute -top-2 -right-2 w-6 h-6 rounded-full bg-accent text-on-accent text-xs font-bold flex items-center justify-center">
                           {i + 1}
                         </span>
                       </div>
@@ -344,9 +342,9 @@ export default function Home() {
         {/* ===== TESTIMONIALS ===== */}
         <section ref={testimonialsRef} className="reveal py-24 px-6 sm:px-10 lg:px-16 bg-gray-50/50 dark:bg-surface/30">
           <div className="max-w-5xl mx-auto">
-            <div className="text-center mb-16">
+            <div className="mb-12 border-t-2 border-gray-900 dark:border-white/80 pt-6">
               <span className="text-sm font-mono text-accent tracking-widest uppercase">Testimonials</span>
-              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mt-3">
+              <h2 className="text-4xl sm:text-6xl font-bold tracking-tighter text-gray-900 dark:text-white mt-3">
                 What People Say
               </h2>
             </div>
@@ -379,7 +377,7 @@ export default function Home() {
         <section ref={ctaRef} className="reveal py-24 px-6 sm:px-10 lg:px-16">
           <div className="max-w-3xl lg:max-w-6xl mx-auto text-center">
             <div className="relative glass-card p-12 sm:p-16 overflow-hidden">
-              <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-accent via-purple-400 to-pink-400" />
+              <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-accent to-accent-2" />
               <RocketArt className="w-32 mx-auto mb-4" />
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-4">
                 Ready to Collaborate?
@@ -390,13 +388,13 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row justify-center gap-3">
                 <button
                   onClick={() => navigate("/contact-me")}
-                  className="group flex items-center justify-center gap-2 bg-accent hover:bg-accent-dark text-white px-6 py-3 rounded-xl font-medium transition-all duration-300 hover:shadow-lg hover:shadow-accent/25"
+                  className="group flex items-center justify-center gap-2 bg-accent hover:bg-accent-dark text-on-accent px-6 py-3 rounded-full font-medium transition-all duration-150 hover:shadow-lg hover:shadow-accent/25"
                 >
                   Get in Touch <FaArrowRight className="text-sm group-hover:translate-x-1 transition-transform" />
                 </button>
                 <button
                   onClick={handleMail}
-                  className="flex items-center justify-center gap-2 border border-gray-200 dark:border-white/10 hover:border-accent text-gray-700 dark:text-gray-300 hover:text-accent px-6 py-3 rounded-xl font-medium transition-all duration-300"
+                  className="flex items-center justify-center gap-2 border border-gray-200 dark:border-white/10 hover:border-accent text-gray-700 dark:text-gray-300 hover:text-accent px-6 py-3 rounded-full font-medium transition-all duration-150"
                 >
                   <FaEnvelope className="text-sm" /> Send Email
                 </button>

@@ -14,7 +14,7 @@ export default function Footer() {
             href="https://www.linkedin.com/in/imvk1/"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-400 hover:text-accent transition-colors duration-300"
+            className="text-gray-400 hover:text-accent transition-colors duration-150"
             aria-label="LinkedIn"
           >
             <FaLinkedin size={18} />
@@ -23,7 +23,7 @@ export default function Footer() {
             href="https://github.com/imvk01"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-400 hover:text-accent transition-colors duration-300"
+            className="text-gray-400 hover:text-accent transition-colors duration-150"
             aria-label="GitHub"
           >
             <FaGithub size={18} />
